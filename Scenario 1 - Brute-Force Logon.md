@@ -9,15 +9,15 @@ This scenario simulates an attacker repeatedly failing to log in to a workstatio
 2.  Attempted a final login with the correct password.
 3.  Navigated to the Wazuh Dashboard's search interface.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](Images/dashboard.png)
 
 5.  Searched specifically using the Windows Event ID filter: `data.win.system.eventID: 4625`.
 
-![[fail-results.png]]
+![Failed Logon Results](Images/fail-results.png)
 
 5.  Followed up by searching for successful logins using: `data.win.system.eventID: 4624`. Finding initial logon and logon after failed attempts.
 
-![[success-results.png]]
+![Successful Logon Results](Images/success-results.png)
 ### Analysis & Detection (What I Found)
 *   **Key Event IDs:**
     *   `4625`: Failed Logon Attempt (Indicates brute force activity).
