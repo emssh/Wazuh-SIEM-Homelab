@@ -7,6 +7,9 @@ This lab was created with the goal of understanding and practicing advanced secu
 *   Wazuh Dashboard / SIEM Platform
 *   Windows 11 Virtual Machine (Target/Endpoint)
 
+### Project Diagram
+![Diagram of the Lab Components](Images/lab-diagram.png)
+
 ### **Lab Scope**
 Both scenarios demonstrate key skills in:
 *   Real-Time Log Monitoring and Querying (Wazuh/SIEM).
