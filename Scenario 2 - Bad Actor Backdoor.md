@@ -15,7 +15,7 @@ This scenario models an internal threat or compromised credential used to quietl
     *   Event C: Group membership changes occurred, specifically adding `[pwned]` user (bad actor) to the **Administrators** group. 
 
 ![User Added Logs](Images/user-added-log.png)
-*Events bottom to top*
+(*Events bottom to top*)
 ### Analysis & Detection (What I Found)
  **Key Indicators of Compromise (IOCs):**
 1.  **Unauthorized Account Creation:** Look for `NewUser` events without a preceding ticket or justification.
