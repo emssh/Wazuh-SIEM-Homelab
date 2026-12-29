@@ -7,14 +7,14 @@ This scenario models an internal threat or compromised credential used to quietl
 ### Steps Performed (The Simulation)
 1.  **Initial Access:** Using PowerShell with elevated administrative rights, a new user account was created (`pwned`) and basic credentials were established. Then the `pwned` account was also given admin access to the computer (simulating an attacker creating a backdoor)
 
-![[making-user.png|592]]
+![Creating the Attacker Account](Images/making-user.png)
 
 3.  **Persistence Establishment (Detection):** Monitoring the Wazuh Dashboard's Threat Hunting page revealed a chain of suspicious, low-volume events:
     *   Event A: Account creation.
     *   Event B: The account was enabled/activated.
     *   Event C: Group membership changes occurred, specifically adding `[pwned]` user (bad actor) to the **Administrators** group. 
 
-![[user-added-log.png|700]]
+![User Added Logs](Images/user-added-log.png)
 *Events bottom to top*
 ### Analysis & Detection (What I Found)
  **Key Indicators of Compromise (IOCs):**
