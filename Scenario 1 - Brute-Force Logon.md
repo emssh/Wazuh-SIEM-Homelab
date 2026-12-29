@@ -9,7 +9,7 @@ This scenario simulates an attacker repeatedly failing to log in to a workstatio
 2.  Attempted a final login with the correct password.
 3.  Navigated to the Wazuh Dashboard's search interface.
 
-![](images/dashboard.png)
+![Dashboard](images/dashboard.png)
 
 5.  Searched specifically using the Windows Event ID filter: `data.win.system.eventID: 4625`.
 
